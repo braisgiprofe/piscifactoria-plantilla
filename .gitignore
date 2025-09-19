@@ -1,0 +1,22 @@
+# Compilación
+*.class
+*.jar
+*.war
+*.ear
+
+# Carpeta target de Maven
+target/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
